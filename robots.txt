@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://d36409828-cell.github.io/vexocraft-site/sitemap.xml
