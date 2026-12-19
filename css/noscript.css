@@ -1,0 +1,7 @@
+/* Keep navigation usable even when browser scripting is disabled. */
+.menu-toggle{display:none!important}
+.nav{height:auto;min-height:92px;flex-wrap:wrap;padding-block:18px}
+.nav-links{position:static;display:flex;height:auto;flex-wrap:wrap;flex-direction:row;gap:12px;padding:0;box-shadow:none;background:transparent;border:0}
+.nav-links>a{height:auto;padding:8px 10px}
+.nav-links>a[aria-current]::after{display:none}
+@media(max-width:640px){.nav-links{flex-basis:100%}.nav-links>a{font-size:11px}}
